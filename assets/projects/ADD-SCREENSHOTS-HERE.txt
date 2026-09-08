@@ -1,0 +1,26 @@
+PROJECT SCREENSHOTS
+
+Put your final screenshots in this folder using these names:
+
+1. codelog.png
+2. jobpulse.png
+3. quickcard.png
+4. ai-dashboard.png
+
+Recommended:
+- PNG or WebP
+- Landscape 16:9-ish image
+- Crop out personal/private information
+- Use a clean app state with realistic sample data
+
+After adding an image, open index.html and replace that project's
+<div class="project-image-placeholder">...</div>
+
+with, for example:
+
+<img class="project-image"
+     src="assets/projects/codelog.png"
+     alt="CodeLog application screenshot">
+
+You can also send the screenshots back to ChatGPT and have the portfolio
+updated automatically.
