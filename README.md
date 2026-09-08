@@ -1,57 +1,117 @@
-# Khushi Bhandari — Portfolio Website
+# Khushi Bhandari — Portfolio
 
-A responsive one-page software-engineering portfolio built with plain HTML, CSS, and JavaScript.
+My personal portfolio website showcasing my experience, technical skills, and software development projects.
 
-## Before publishing
+🌐 **Live Portfolio:** [View Portfolio](https://khushi1067.github.io/portfolio/)
 
-1. Open `index.html`.
-2. GitHub and LinkedIn links are already connected.
-3. Review the "AI Customer Support Analytics Dashboard" card. The latest resume appears to contain duplicated QuickCard bullets for that project, so the site intentionally uses only the confirmed project title and tech stack.
-4. Optional: update wording, project links, screenshots, or colors.
+## About
 
-## Run locally
+I'm Khushi Bhandari, a Full-Stack Software Engineer and Backend Developer based in Toronto, Canada.
 
-You can simply double-click `index.html`, or run a local server:
+I enjoy building reliable, API-driven applications and solving backend problems. My experience includes full-stack development, REST APIs, system integrations, databases, debugging, testing, and building applications from idea to implementation.
 
-```bash
+## Tech Stack
+
+**Languages**
+- Java
+- JavaScript
+- Python
+- SQL
+
+**Frontend**
+- React
+- HTML
+- CSS
+
+**Backend**
+- Node.js
+- Express.js
+- Spring Boot
+- REST APIs
+- Microservices
+
+**Databases**
+- MongoDB
+- PostgreSQL
+- Oracle SQL
+
+**Tools & Practices**
+- Git
+- Postman
+- API Testing
+- Jira
+- Confluence
+- Agile / Scrum
+
+## Featured Projects
+
+### JobPulse
+Python-based job search automation tool that scrapes job listings, structures the data, filters duplicates, and ranks opportunities based on configurable skills and seniority criteria.
+
+**Built with:** Python, BeautifulSoup, Requests, SQLite, CSV, pytest
+
+### CodeLog
+Full-stack application for tracking daily work, learning, and blockers through structured CRUD workflows with user authentication.
+
+**Built with:** React, Node.js, Express.js, MongoDB, JWT, REST APIs
+
+### QuickCard
+Full-stack application that transforms user information into professional profile cards, QR codes, and printable PDF resumes.
+
+**Built with:** React, Node.js, Express.js, REST APIs, Puppeteer
+
+### AI Customer Support Analytics Dashboard
+AI-powered customer support application that uses the Claude AI API to turn customer conversations into concise summaries, making interactions faster and easier to review.
+
+**Built with:** React, Node.js, PostgreSQL, REST APIs, Claude AI API
+
+## Portfolio Features
+
+- Responsive design for desktop and mobile
+- Professional experience and education
+- Featured software projects
+- Technical skills
+- Downloadable resume
+- GitHub and LinkedIn integration
+- Smooth scrolling and subtle animations
+
+## Running Locally
+
+Clone the repository:
+
+git clone YOUR_PORTFOLIO_REPOSITORY_URL
+
+Open the project folder:
+
+cd portfolio
+
+Then open `index.html` in your browser.
+
+You can also run a simple local server:
+
 python3 -m http.server 8000
-```
 
-Then open `http://localhost:8000`.
+Then visit:
 
-## Publish with GitHub Pages
+http://localhost:8000
 
-1. Create a new GitHub repository, for example `portfolio`.
-2. Upload/push all files in this folder to the repository.
-3. In GitHub, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select `main` and `/ (root)`, then click **Save**.
-6. GitHub will give you a public URL after deployment finishes.
+## Deployment
 
-If your GitHub username is `yourusername` and the repo is `portfolio`, the site URL will normally look like:
+This portfolio is hosted using GitHub Pages.
 
-`https://yourusername.github.io/portfolio/`
+The site is automatically served from this repository and can be updated by pushing changes to GitHub.
 
-## Files
+## Connect With Me
 
-- `index.html` — site structure/content
-- `styles.css` — responsive design and animations
-- `script.js` — menu and scroll-reveal interactions
-- `Khushi-Bhandari-Resume.pdf` — downloadable resume
+**LinkedIn:**  
+https://www.linkedin.com/in/khushi-bhandari-2304kb/
 
-## Project screenshots
+**GitHub:**  
+https://github.com/khushi1067
 
-Screenshot placeholders are already built into the project cards.
+**Email:**  
+khushibhandari.k5@gmail.com
 
-Add your screenshots to:
+---
 
-`assets/projects/`
-
-Suggested filenames:
-
-- `codelog.png`
-- `jobpulse.png`
-- `quickcard.png`
-- `ai-dashboard.png`
-
-See `assets/projects/ADD-SCREENSHOTS-HERE.txt` for the exact replacement snippet.
+Designed and built by **Khushi Bhandari**.
