@@ -1,259 +1,163 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta
-    name="description"
-    content="Portfolio of Khushi Bhandari — Full-Stack Software Engineer and Backend Developer based in Toronto."
-  />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Khushi Bhandari is a Toronto-based software engineer focused on backend reliability, enterprise payments, and API integrations.">
   <title>Khushi Bhandari | Software Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
-<body>
-  <div class="cursor-glow" aria-hidden="true"></div>
-
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#top">KB<span>.</span></a>
-      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
-      <div class="nav-links">
-        <a href="#about">About</a>
-        <a href="#experience">Experience</a>
+      <a class="brand" href="#top" aria-label="Khushi Bhandari, home"><span class="brand-mark" aria-hidden="true">KB</span> Khushi Bhandari</a>
+      <button class="nav-toggle" type="button" aria-controls="nav-links" aria-expanded="false">Menu</button>
+      <div class="nav-links" id="nav-links">
         <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
         <a href="#skills">Skills</a>
         <a href="#contact">Contact</a>
-        <a class="nav-resume" href="Khushi-Bhandari-Resume.pdf" target="_blank" rel="noopener">Resume ↗</a>
+        <a class="nav-resume" href="Khushi-Bhandari-Resume.pdf">Résumé ↗</a>
       </div>
     </nav>
   </header>
 
-  <main id="top">
-    <section class="hero container">
-      <div class="hero-copy reveal">
-        <p class="eyebrow"><span class="status-dot"></span> Toronto, Canada</p>
-        <h1>
-          I build reliable
-          <span class="gradient-text">full-stack & backend</span>
-          software.
-        </h1>
-        <p class="hero-text">
-          I'm <strong>Khushi Bhandari</strong>, a software engineer focused on backend development, APIs, integrations, database-driven applications, and clean user experiences.
-I enjoy building API-driven products, solving backend problems, and turning messy requirements into simple, reliable software.
-        </p>
+  <main id="main">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Software engineer · Toronto, ON</p>
+        <h1 id="hero-title">Backend systems.<br><span>Built for reliability.</span></h1>
+        <p class="hero-text">I'm Khushi Bhandari. I build APIs for enterprise payments, troubleshoot production issues, and help teams ship reliable changes.</p>
         <div class="hero-actions">
-          <a class="btn primary" href="#projects">View my work</a>
-          <a class="btn secondary" href="mailto:khushibhandari.k5@gmail.com">Email me</a>
-        </div>
-        <div class="hero-meta">
-          <span>Java</span><span>Python</span><span>Node.js</span><span>React</span><span>SQL</span><span>MongoDB</span>
-        </div>
-        <div class="hero-socials">
-          <a href="https://github.com/khushi1067" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-          <a href="https://www.linkedin.com/in/khushi-bhandari-2304kb/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a class="btn primary" href="#projects">Explore projects <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="https://github.com/khushi1067">GitHub ↗</a>
         </div>
       </div>
 
-      <aside class="hero-card reveal delay-1" aria-label="Profile summary">
-        <div class="code-window">
-          <div class="window-top">
-            <span></span><span></span><span></span>
-            <small>profile.js</small>
-          </div>
-          <pre><code><span class="code-key">const</span> engineer = {
-  name: <span class="code-value">"Khushi Bhandari"</span>,
-  role: <span class="code-value">"Software Engineer"</span>,
-  focus: [
-    <span class="code-value">"Backend Development"</span>,
-    <span class="code-value">"APIs & Integrations"</span>,
-    <span class="code-value">"Full-Stack Apps"</span>
-  ],
-  mindset: <span class="code-value">"build • test • improve"</span>
-};</code></pre>
+      <aside class="hero-card" aria-labelledby="reliability-title">
+        <div class="panel-header">
+          <span class="panel-dot" aria-hidden="true"></span>
+          <h2 id="reliability-title">Payment reliability</h2>
         </div>
+        <ol class="workflow">
+          <li><strong>Trace the failure</strong><span>Application logs &amp; SQL records</span></li>
+          <li><strong>Reproduce the defect</strong><span>REST API checks in Postman</span></li>
+          <li><strong>Fix and verify</strong><span>Input validation &amp; QA testing</span></li>
+        </ol>
+        <a class="panel-link" href="#experience">Experience at Avita Solutions <span aria-hidden="true">↘</span></a>
       </aside>
     </section>
 
-    <section id="about" class="section container">
-      <div class="section-heading reveal">
-        <p class="section-kicker">01 / ABOUT</p>
-        <h2>Engineering with a backend-first mindset.</h2>
-      </div>
-      <div class="about-grid">
-        <div class="about-copy reveal">
-          <p>
-            Full-stack software engineer with experience building and maintaining enterprise and web
-            applications, with a strong focus on backend development and system integration.
-          </p>
-          <p>
-            I work across APIs, databases, debugging, testing, and application workflows, and I enjoy
-            turning business requirements into dependable software that is easier to use and maintain.
-          </p>
-        </div>
-        <div class="about-cards reveal delay-1">
-          <article class="mini-card"><strong>4</strong><span>Core programming languages</span></article>
-          <article class="mini-card"><strong>4</strong><span>Portfolio projects</span></article>
-          <article class="mini-card"><strong>3</strong><span>Database technologies</span></article>
-          <article class="mini-card"><strong>∞</strong><span>Curiosity to keep learning</span></article>
-        </div>
+    <section id="projects" class="section container">
+      <div class="section-heading"><h2>Selected projects</h2></div>
+      <div class="project-grid">
+        <article class="project-card featured">
+          <div class="feature-copy">
+            <p class="project-label">Database performance</p>
+            <h3>SQL Query Optimizer</h3>
+            <p>Compares two queries on an uploaded dataset using execution times and PostgreSQL execution plans. Claude generates SQL from natural language and suggests optimizations, which the tool validates against the database and retests.</p>
+            <div class="tags"><span>Python</span><span>Streamlit</span><span>Neon PostgreSQL</span><span>Claude API</span></div>
+            <a class="project-link" href="https://khushi1067.github.io/sql-query-optimizer/">View SQL Query Optimizer ↗</a>
+          </div>
+          <div class="feature-visual">
+            <p class="query-dataset">Uploaded dataset</p>
+            <div class="query-pair"><span>Query A</span><span>Query B</span></div>
+            <p class="query-result">Compare execution times<br>and query plans</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <p class="project-label">Support analytics</p>
+          <h3>AI Customer Support Analytics Dashboard</h3>
+          <p>Turns long customer support conversations into structured summaries and actionable insights for faster case review.</p>
+          <div class="tags"><span>React</span><span>Node.js</span><span>REST APIs</span><span>PostgreSQL</span><span>Claude API</span></div>
+        </article>
+        <article class="project-card">
+          <p class="project-label">Developer productivity</p>
+          <h3>CodeLog</h3>
+          <p>Brings work logs, learning progress, and blockers into a single app with authenticated workflows for creating, viewing, editing, and deleting entries.</p>
+          <div class="tags"><span>React</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>JWT</span></div>
+          <a class="project-link" href="https://code-log-theta.vercel.app/login">Open CodeLog ↗</a>
+        </article>
+        <article class="project-card">
+          <p class="project-label">Python automation</p>
+          <h3>JobPulse</h3>
+          <p>A command-line tool that collects public job postings, filters duplicates with SQLite, and ranks listings using configurable criteria.</p>
+          <div class="tags"><span>Python</span><span>Requests</span><span>BeautifulSoup</span><span>SQLite</span><span>CSV</span><span>pytest</span></div>
+        </article>
       </div>
     </section>
 
     <section id="experience" class="section container">
-      <div class="section-heading reveal">
-        <p class="section-kicker">02 / EXPERIENCE</p>
-        <h2>Professional experience.</h2>
-      </div>
-
+      <div class="section-heading"><h2>Experience</h2></div>
       <div class="timeline">
-        <article class="timeline-item reveal">
-          <div class="timeline-marker"></div>
-          <div class="timeline-date">Jan 2025 — Present</div>
+        <article class="timeline-item">
+          <p class="timeline-date">Mar 2025 – Present</p>
           <div class="timeline-content">
-            <div class="role-topline">
-              <div>
-                <h3>Software Engineer</h3>
-                <p class="company">Avita Solutions · Remote</p>
-              </div>
-              <span class="pill">Current</span>
-            </div>
+            <h3>Software Engineer</h3>
+            <p class="company">Avita Solutions · Remote</p>
             <ul>
-              <li>Built and maintained backend features using Java, Spring Boot, SQL, and REST APIs.</li>
-              <li>Troubleshot application issues using SQL, logs, and Postman to support reliable workflows.</li>
-              <li>Developed and tested API integrations for smooth data exchange between applications.</li>
-              <li>Worked with developers, QA, and business teams to deliver features and resolve defects.</li>
-              <li>Participated in code reviews, sprint planning, and Agile documentation.</li>
+              <li>Build and maintain Java and Spring Boot REST APIs for enterprise payment workflows, update SQL logic, and assess the impact on dependent microservices.</li>
+              <li>Reduced repeat payment failures by tracing production errors through logs and SQL records, reproducing API defects in Postman, and fixing validation and edge cases.</li>
+              <li>Improved data consistency across services by resolving integration defects and working with QA to verify fixes before deployment.</li>
+              <li>Support payment-service releases through code reviews, API documentation, and CI/CD pipeline checks.</li>
             </ul>
           </div>
         </article>
-
-        <article class="timeline-item reveal">
-          <div class="timeline-marker"></div>
-          <div class="timeline-date">Mar 2025 — May 2025</div>
+        <article class="timeline-item">
+          <p class="timeline-date">Mar 2025 – May 2025</p>
           <div class="timeline-content">
             <h3>Data Analyst</h3>
             <p class="company">Federal Election Campaign · Toronto, ON</p>
             <ul>
-              <li>Analyzed operational data using SQL and Excel to identify trends, errors, and inconsistencies.</li>
-              <li>Cleaned and validated datasets to improve reporting quality and reliability.</li>
-              <li>Built Power BI dashboards to track key metrics and improve performance visibility.</li>
-              <li>Automated recurring reporting tasks and worked with stakeholders on useful data insights.</li>
+              <li>Cleaned, validated, and reconciled records from multiple sources using SQL and Excel to support reporting across 200,000+ interactions.</li>
+              <li>Built Power BI dashboards to track outreach across 40,000 doors and refreshed Excel walk lists for 10–15 field groups daily.</li>
             </ul>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="projects" class="section container">
-      <div class="section-heading reveal">
-        <p class="section-kicker">03 / PROJECTS</p>
-        <h2>Things I've built.</h2>
-        <p class="section-subtitle">A mix of full-stack applications, automation, APIs, and backend-focused projects.</p>
-      </div>
-
-      <div class="project-grid">
-        <article class="project-card featured reveal">
-          <div class="project-number">01</div>
-          <div>
-            <p class="project-label">Full-stack application</p>
-            <h3>CodeLog</h3>
-            <p>
-              A React and Node.js app with CRUD APIs and MongoDB for centralizing daily work,
-              learning, and blocker tracking, with JWT authentication and structured schemas.
-            </p>
-            <div class="tags">
-              <span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>JWT</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card reveal delay-1">
-          <div class="project-number">02</div>
-          <div>
-            <p class="project-label">Python automation</p>
-            <h3>JobPulse</h3>
-            <p>
-              Job-search automation that scrapes HTML listings, structures the data, ranks opportunities,
-              stores history in SQLite, and filters duplicate jobs.
-            </p>
-            <div class="tags">
-              <span>Python</span><span>BeautifulSoup</span><span>SQLite</span><span>pytest</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="project-number">03</div>
-          <div>
-            <p class="project-label">Document automation</p>
-            <h3>QuickCard</h3>
-            <p>
-              Full-stack application that converts information into professional profile cards,
-              QR codes, and printable PDF resumes with frontend and backend services.
-            </p>
-            <div class="tags">
-              <span>React</span><span>Node.js</span><span>REST APIs</span><span>Puppeteer</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card reveal delay-1">
-          <div class="project-number">04</div>
-          <div>
-            <p class="project-label">AI-powered application</p>
-            <h3>AI Customer Support Analytics Dashboard</h3>
-            <p>
-AI-powered customer support analytics application that uses the Claude AI API to turn customer conversations into concise summaries, helping support teams review interactions faster and reduce manual analysis.            </p>
-            
-            <div class="tags">
-              <span>React</span><span>Node.js</span><span>PostgreSQL</span><span>Claude API</span>
-            </div>
           </div>
         </article>
       </div>
     </section>
 
     <section id="skills" class="section container">
-      <div class="section-heading reveal">
-        <p class="section-kicker">04 / SKILLS</p>
-        <h2>Technical toolkit.</h2>
-      </div>
+      <div class="section-heading"><h2>Technical skills</h2></div>
       <div class="skills-grid">
-        <article class="skill-group reveal">
+        <article class="skill-group">
           <h3>Languages</h3>
-          <div class="skill-list"><span>Java</span><span>JavaScript</span><span>Python</span><span>SQL</span></div>
+          <div class="skill-list"><span>Java</span><span>SQL</span><span>JavaScript</span><span>Python</span><span>HTML/CSS</span></div>
         </article>
-        <article class="skill-group reveal delay-1">
-          <h3>Web & Backend</h3>
-          <div class="skill-list"><span>React</span><span>Node.js</span><span>Express.js</span><span>Spring Boot</span><span>REST APIs</span><span>Microservices</span><span>HTML/CSS</span><span>JSON</span><span>XML</span></div>
+        <article class="skill-group">
+          <h3>Frameworks &amp; APIs</h3>
+          <div class="skill-list"><span>Spring Boot</span><span>REST APIs</span><span>FastAPI</span><span>React</span><span>Node.js</span><span>Express.js</span><span>Streamlit</span><span>JWT</span></div>
         </article>
-        <article class="skill-group reveal">
+        <article class="skill-group">
           <h3>Databases</h3>
-          <div class="skill-list"><span>Oracle SQL</span><span>PostgreSQL</span><span>MongoDB</span></div>
+          <div class="skill-list"><span>PostgreSQL</span><span>MongoDB</span><span>Oracle SQL</span><span>SQLite</span></div>
         </article>
-        <article class="skill-group reveal delay-1">
-          <h3>Development & Delivery</h3>
-          <div class="skill-list"><span>Git</span><span>Postman</span><span>API Testing</span><span>API Development</span><span>Debugging</span><span>Application Logs</span><span>Jira</span><span>Confluence</span><span>SharePoint</span><span>Agile</span><span>Scrum</span></div>
+        <article class="skill-group">
+          <h3>Testing &amp; delivery</h3>
+          <div class="skill-list"><span>Postman</span><span>pytest</span><span>Git</span><span>GitHub Actions</span><span>Jenkins</span><span>Docker</span><span>Kafka</span><span>CI/CD</span><span>Jira</span><span>Debugging</span></div>
+        </article>
+        <article class="skill-group">
+          <h3>Tools &amp; practices</h3>
+          <div class="skill-list"><span>Confluence</span><span>SharePoint</span><span>CRM tools</span><span>Agile/Scrum</span><span>SDLC</span><span>Code reviews</span><span>Technical documentation</span></div>
         </article>
       </div>
     </section>
 
-    <section class="section container education-section">
-      <div class="section-heading reveal">
-        <p class="section-kicker">05 / EDUCATION</p>
-        <h2>Education.</h2>
-      </div>
+    <section class="section container" aria-labelledby="education-title">
+      <div class="section-heading"><h2 id="education-title">Education</h2></div>
       <div class="education-grid">
-        <article class="education-card reveal">
-          <p class="edu-year">2024 — 2025</p>
+        <article class="education-card">
+          <p>Jan 2024 – Apr 2025</p>
           <h3>Diploma in Computer Programming</h3>
           <p>Seneca Polytechnic · Canada</p>
         </article>
-        <article class="education-card reveal delay-1">
-          <p class="edu-year">2021 — 2023</p>
+        <article class="education-card">
+          <p>Aug 2021 – Dec 2023</p>
           <h3>Bachelor of Science in Information Technology</h3>
           <p>University of Mumbai · India</p>
         </article>
@@ -261,29 +165,20 @@ AI-powered customer support analytics application that uses the Claude AI API to
     </section>
 
     <section id="contact" class="contact-section">
-      <div class="container contact-inner reveal">
-        <p class="section-kicker">06 / CONTACT</p>
-        <h2>Have a role, project, or idea in mind?</h2>
-        <p>I'm always happy to connect about software engineering, backend development, APIs, and full-stack opportunities.</p>
+      <div class="container contact-inner">
+        <div>
+          <h2>Get in touch</h2>
+          <p>For software engineering opportunities and collaborations.</p>
+        </div>
         <div class="contact-actions">
           <a class="btn primary" href="mailto:khushibhandari.k5@gmail.com">khushibhandari.k5@gmail.com</a>
-          <a class="btn secondary" href="Khushi-Bhandari-Resume.pdf" target="_blank" rel="noopener">View resume</a>
-        </div>
-        <div class="social-links">
-          <a href="https://www.linkedin.com/in/khushi-bhandari-2304kb/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">LinkedIn ↗</a>
-          <a href="https://github.com/khushi1067" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">GitHub ↗</a>
+          <a class="btn secondary" href="Khushi-Bhandari-Resume.pdf">View résumé</a>
+          <a class="text-link" href="https://www.linkedin.com/in/khushi-bhandari-2304kb/">LinkedIn ↗</a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <div class="container footer-inner">
-      <p>Designed & built by Khushi Bhandari.</p>
-      <p>© <span id="year"></span></p>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
+  <footer class="container"><span>Khushi Bhandari</span><a href="#top">Back to top ↑</a></footer>
 </body>
 </html>

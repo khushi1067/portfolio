@@ -6,9 +6,7 @@ My personal portfolio website showcasing my experience, technical skills, and so
 
 ## About
 
-I'm Khushi Bhandari, a Full-Stack Software Engineer and Backend Developer based in Toronto, Canada.
-
-I enjoy building reliable, API-driven applications and solving backend problems. My experience includes full-stack development, REST APIs, system integrations, databases, debugging, testing, and building applications from idea to implementation.
+I'm Khushi Bhandari, a software engineer based in Toronto, Canada. I build and maintain backend services for enterprise payments, with a focus on reliable APIs, consistent data across services, and smoother releases.
 
 ## Tech Stack
 
@@ -45,6 +43,11 @@ I enjoy building reliable, API-driven applications and solving backend problems.
 
 ## Featured Projects
 
+### SQL Query Optimizer
+Compares SQL queries using measured execution times and PostgreSQL query plans. Claude suggests optimizations and generates SQL that the app validates against the database.
+
+**Built with:** Python, Streamlit, Neon PostgreSQL, Claude API
+
 ### JobPulse
 Python-based job search automation tool that scrapes job listings, structures the data, filters duplicates, and ranks opportunities based on configurable skills and seniority criteria.
 
@@ -54,11 +57,6 @@ Python-based job search automation tool that scrapes job listings, structures th
 Full-stack application for tracking daily work, learning, and blockers through structured CRUD workflows with user authentication.
 
 **Built with:** React, Node.js, Express.js, MongoDB, JWT, REST APIs
-
-### QuickCard
-Full-stack application that transforms user information into professional profile cards, QR codes, and printable PDF resumes.
-
-**Built with:** React, Node.js, Express.js, REST APIs, Puppeteer
 
 ### AI Customer Support Analytics Dashboard
 AI-powered customer support application that uses the Claude AI API to turn customer conversations into concise summaries, making interactions faster and easier to review.
@@ -73,7 +71,7 @@ AI-powered customer support application that uses the Claude AI API to turn cust
 - Technical skills
 - Downloadable resume
 - GitHub and LinkedIn integration
-- Smooth scrolling and subtle animations
+- Smooth scrolling with reduced-motion support
 
 ## Running Locally
 
